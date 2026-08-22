@@ -1,0 +1,82 @@
+[
+  {
+    "raw_text": "Ministry of Energy Diesel Oil 20L",
+    "canonical_id": "fuel_diesel_20l",
+    "price": 26.8
+  },
+  {
+    "raw_text": "Ministry of Energy UNL95 20 L",
+    "canonical_id": "fuel_gasoline_95_20l",
+    "price": 27.61
+  },
+  {
+    "raw_text": "Pain D'or Pain Arabe Blanc Grand - 6 loaves",
+    "canonical_id": "bread_arabic_white_large",
+    "price": 1.1
+  },
+  {
+    "raw_text": "Brown Bread Arabic Small Promo Pack",
+    "canonical_id": "bread_arabic_brown_small",
+    "price": 0.65
+  },
+  {
+    "raw_text": "Wooden Bakery Pain Arabe Moyen",
+    "canonical_id": "bread_arabic_white_medium",
+    "price": 0.6
+  },
+  {
+    "raw_text": "Wooden Bakery Kaak Milk 450g",
+    "canonical_id": "unmatched",
+    "price": 2.5
+  },
+  {
+    "raw_text": "Motul Engine Oil 10W40 4L",
+    "canonical_id": "unmatched",
+    "price": 35.0
+  },
+  {
+    "raw_text": "IPT Banzin 98 Octane 20L",
+    "canonical_id": "fuel_gasoline_98_20l",
+    "price": 28.0
+  },
+  {
+    "raw_text": "Khobz Asmar Zghir 400g",
+    "canonical_id": "bread_arabic_brown_small",
+    "price": 0.5
+  },
+  {
+    "raw_text": "Pita Bread Meduim White Al Forno",
+    "canonical_id": "bread_arabic_white_medium",
+    "price": 0.55
+  },
+  {
+    "raw_text": "Toast Bread Multigrain 500g $2.10",
+    "canonical_id": "unmatched",
+    "price": 2.1
+  },
+  {
+    "raw_text": "Pain Arabe Blanc Grand Taille - Chayeb",
+    "canonical_id": "bread_arabic_white_large",
+    "price": 0.8
+  },
+  {
+    "raw_text": "Gaz Butane Domestic 10kg - $14.00",
+    "canonical_id": "fuel_lpg_10kg",
+    "price": 14.0
+  },
+  {
+    "raw_text": "DIESEL 2,380,000 L.L.",
+    "canonical_id": "fuel_diesel_20l",
+    "price": 26.59
+  },
+  {
+    "raw_text": "Gasoline 95 20l Peg 89500 2465000",
+    "canonical_id": "fuel_gasoline_95_20l",
+    "price": 27.54
+  },
+  {
+    "raw_text": "WHITE PITA BREAD LARGE BY WOODEN BAKERY (7 Pcs)",
+    "canonical_id": "bread_arabic_white_large",
+    "price": 0.95
+  }
+]

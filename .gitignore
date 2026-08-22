@@ -1,0 +1,18 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch & Large Model Binaries (if you want to track code, not large weights)
+*.pt
+*.bin
+
+# OS Artifacts
+.DS_Store
+Thumbs.db

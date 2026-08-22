@@ -1,0 +1,62 @@
+[
+  {
+    "canonical_id": "bread_arabic_white_large",
+    "brand": "Al Forno",
+    "pack_size": 825.0,
+    "unit": "g",
+    "price_usd": 1.0,
+    "price_per_standard_unit": 1.0,
+    "confidence": 0.98,
+    "extraction_method": "regex_deterministic"
+  },
+  {
+    "canonical_id": "bread_arabic_brown_small",
+    "brand": "Wooden Bakery",
+    "pack_size": 360.0,
+    "unit": "g",
+    "price_usd": 1.15,
+    "price_per_standard_unit": 1.1181,
+    "confidence": 0.98,
+    "extraction_method": "regex_deterministic"
+  },
+  {
+    "canonical_id": "fuel_gasoline_95_20l",
+    "brand": "Unknown",
+    "pack_size": 20,
+    "unit": "L",
+    "price_usd": 27.61,
+    "price_per_standard_unit": 27.61,
+    "confidence": 0.98,
+    "extraction_method": "regex_deterministic"
+  },
+  {
+    "canonical_id": "fuel_gasoline_98_20l",
+    "brand": "Unknown",
+    "pack_size": 20,
+    "unit": "L",
+    "price_usd": 27.81,
+    "price_per_standard_unit": 27.81,
+    "confidence": 0.98,
+    "extraction_method": "regex_deterministic"
+  },
+  {
+    "canonical_id": "fuel_diesel_20l",
+    "brand": "Unknown",
+    "pack_size": 20,
+    "unit": "L",
+    "price_usd": 26.8,
+    "price_per_standard_unit": 26.8,
+    "confidence": 0.98,
+    "extraction_method": "regex_deterministic"
+  },
+  {
+    "canonical_id": "fuel_lpg_10kg",
+    "brand": "Unknown",
+    "pack_size": 10,
+    "unit": "kg",
+    "price_usd": 13.13,
+    "price_per_standard_unit": 13.13,
+    "confidence": 0.98,
+    "extraction_method": "regex_deterministic"
+  }
+]

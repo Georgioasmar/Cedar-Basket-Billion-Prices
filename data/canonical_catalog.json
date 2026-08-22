@@ -1,0 +1,78 @@
+{
+  "items": [
+    {
+      "id": "bread_arabic_white_large",
+      "category": "food",
+      "canonical_name": "Arabic Bread White Large",
+      "standard_unit": "g",
+      "standard_pack_size": 825,
+      "base_price_usd": 1.00,
+      "aliases": ["pita white big", "arabic bread white large", "pain arabe grand", "khobz arabi kbir"]
+    },
+    {
+      "id": "bread_arabic_white_medium",
+      "category": "food",
+      "canonical_name": "Arabic Bread White Medium",
+      "standard_unit": "g",
+      "standard_pack_size": 400,
+      "base_price_usd": 0.50,
+      "aliases": ["arabic bread white medium", "pita white medium", "pain arabe moyen", "khobz arabi wassat"]
+    },
+    {
+      "id": "bread_arabic_brown_small",
+      "category": "food",
+      "canonical_name": "Arabic Bread Brown Small",
+      "standard_unit": "g",
+      "standard_pack_size": 350,
+      "base_price_usd": 0.60,
+      "aliases": ["arabic bread brown small", "brown pita bread small", "pain arabe brun petit", "khobz asmar zghir"]
+    },
+    {
+      "id": "fuel_gasoline_95_20l",
+      "category": "transport",
+      "canonical_name": "95 Octane Gasoline 20L",
+      "standard_unit": "L",
+      "standard_pack_size": 20,
+      "base_price_usd": 24.50,
+      "aliases": ["unl 95", "gasoline 95", "essence 95", "95 octane"]
+    },
+    {
+      "id": "fuel_gasoline_98_20l",
+      "category": "transport",
+      "canonical_name": "98 Octane Gasoline 20L",
+      "standard_unit": "L",
+      "standard_pack_size": 20,
+      "base_price_usd": 24.90,
+      "aliases": ["unl 98", "gasoline 98", "essence 98", "98 octane"]
+    },
+    {
+      "id": "fuel_diesel_20l",
+      "category": "transport",
+      "canonical_name": "Diesel Fuel 20L",
+      "standard_unit": "L",
+      "standard_pack_size": 20,
+      "base_price_usd": 23.80,
+      "aliases": ["diesel", "mazout"]
+    },
+    {
+      "id": "fuel_lpg_10kg",
+      "category": "energy",
+      "canonical_name": "LPG Cooking Gas 10kg",
+      "standard_unit": "kg",
+      "standard_pack_size": 10,
+      "base_price_usd": 12.40,
+      "aliases": ["lpg", "gas (lpg)", "cooking gas", "bonbonne de gaz", "qannit ghaz"]
+    }
+  ],
+  "_note": "base_price_usd values for items beyond the original three are provisional MVP baselines chosen consistent with observed labeled prices; replace with a real base-period snapshot once collection history exists.",
+  "weights_cas": {
+    "food": 0.200,
+    "transport": 0.131,
+    "energy": 0.100
+  },
+  "weights_modern": {
+    "food": 0.350,
+    "transport": 0.250,
+    "energy": 0.150
+  }
+}
